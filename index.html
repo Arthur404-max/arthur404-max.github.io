@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="Портфолио Arthur — frontend-разработка, UI/UX и современные цифровые продукты.">
+  <title>Arthur — Frontend developer & UI/UX</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/project-faer.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+      <a class="brand" href="#top" aria-label="Arthur — на главную">
+        <span class="brand-mark">A<span>.</span></span>
+        <span class="brand-text">ARTHUR<small>FRONTEND DEVELOPER</small></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="#projects" data-nav="projects">Проекты</a>
+        <a href="#about" data-nav="about">Обо мне</a>
+        <a href="#services" data-nav="services">Услуги</a>
+        <a href="#process" data-nav="process">Процесс</a>
+      </nav>
+
+      <a class="header-cta" href="#process">Мой подход <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Меню" hidden>
+    <nav aria-label="Мобильная навигация">
+      <a href="#projects"><span>01</span>Проекты</a>
+      <a href="#about"><span>02</span>Обо мне</a>
+      <a href="#services"><span>03</span>Услуги</a>
+      <a href="#process"><span>04</span>Процесс</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <div class="availability reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            Frontend · UI/UX · Creative development
+          </div>
+          <h1 id="hero-title" class="reveal" style="--delay: 80ms">
+            <span class="hero-title-line">Создаю сайты,</span>
+            <span class="hero-title-line">которые <span class="accent-word">цепляют.</span></span>
+          </h1>
+          <p class="hero-description reveal" style="--delay: 160ms">
+            Привет, я Артур — frontend-разработчик. Превращаю смелые идеи в современные digital-продукты с понятной логикой и сильным характером.
+          </p>
+          <div class="hero-actions reveal" style="--delay: 240ms">
+            <a class="button button--primary" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
+            <a class="button button--ghost" href="#process">Как я работаю <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta reveal" style="--delay: 320ms">
+            <div><strong>04</strong><span>избранных проекта</span></div>
+            <div><strong>UI/UX</strong><span>+ frontend</span></div>
+            <div><strong>2026</strong><span>портфолио</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay: 180ms">
+          <div class="visual-stage">
+            <div class="preview-peek preview-peek--one" aria-hidden="true">
+              <img src="assets/project-1c.webp" alt="" width="1440" height="1000">
+            </div>
+            <div class="preview-peek preview-peek--two" aria-hidden="true">
+              <img src="assets/project-it-english.webp" alt="" width="1440" height="1000">
+            </div>
+            <button class="project-preview" type="button" data-project="faer" aria-label="Открыть кейс FAER">
+              <span class="preview-toolbar">
+                <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span>SELECTED WORK / 01</span>
+                <span class="preview-live"><i></i> LIVE</span>
+              </span>
+              <span class="preview-image">
+                <img src="assets/project-faer.webp" alt="Главный экран сайта FAER с огненным шоу" width="1440" height="1000">
+              </span>
+              <span class="preview-footer">
+                <span><strong>FAER</strong><small>Immersive landing</small></span>
+                <span class="preview-arrow" aria-hidden="true">↗</span>
+              </span>
+            </button>
+            <div class="floating-chip floating-chip--top" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Clean code
+            </div>
+            <div class="floating-chip floating-chip--bottom" aria-hidden="true">
+              <span class="mini-avatars"><i>A</i><i>UI</i><i>UX</i></span>
+              Designed with intent
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>SCROLL TO EXPLORE</span>
+        <a href="#projects" aria-label="Перейти к проектам"><span></span></a>
+        <span>PORTFOLIO / DIGITAL WORLD</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Направления работы">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>FRONTEND DEVELOPMENT</span><i>✳</i><span>UI/UX DESIGN</span><i>✳</i><span>CREATIVE MOTION</span><i>✳</i><span>RESPONSIVE WEB</span><i>✳</i><span>DIGITAL PRODUCTS</span><i>✳</i>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>FRONTEND DEVELOPMENT</span><i>✳</i><span>UI/UX DESIGN</span><i>✳</i><span>CREATIVE MOTION</span><i>✳</i><span>RESPONSIVE WEB</span><i>✳</i><span>DIGITAL PRODUCTS</span><i>✳</i>
+        </div>
+      </div>
+    </div>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-kicker"><span>01</span> SELECTED WORK</p>
+            <h2 id="projects-title">Проекты, в которых<br>есть <em>характер.</em></h2>
+          </div>
+          <p class="section-intro">Четыре разных задачи. Один подход: сильная идея, точная анимация и интерфейс, который не мешает пользователю.</p>
+        </div>
+
+        <div class="project-toolbar reveal">
+          <div class="project-filters" role="group" aria-label="Фильтр проектов">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Все <span>04</span></button>
+            <button class="filter-button" type="button" data-filter="landing" aria-pressed="false">Лендинги</button>
+            <button class="filter-button" type="button" data-filter="app" aria-pressed="false">Веб-приложения</button>
+            <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI</button>
+          </div>
+          <p class="project-count" id="project-count" aria-live="polite">04 проекта</p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card project-card--wide reveal" data-category="landing" data-project-card="faer">
+            <button class="project-media" type="button" data-project="faer" aria-label="Открыть кейс FAER">
+              <img src="assets/project-faer.webp" alt="Атмосферный лендинг FAER с фаер-шоу" width="1440" height="1000" loading="lazy">
+              <span class="media-shade" aria-hidden="true"></span>
+              <span class="project-index">01 / 04</span>
+              <span class="media-open" aria-hidden="true">↗</span>
+              <span class="media-caption">FAER — BAR & FIRE SHOW</span>
+            </button>
+            <div class="project-info">
+              <p class="project-category">IMMERSIVE LANDING · WEB</p>
+              <h3>FAER</h3>
+              <p class="project-lead">Ночь, которая загорается.</p>
+              <p class="project-description">Атмосферный сайт коктейль-бара с кинематографичной подачей, интерактивной галереей и пошаговым бронированием.</p>
+              <div class="project-tags"><span>Лендинг</span><span>Анимация</span><span>UX/UI</span></div>
+              <div class="project-actions">
+                <button class="case-link" type="button" data-project="faer">Смотреть кейс <span aria-hidden="true">↗</span></button>
+                <a class="text-link" href="https://arthur404-max.github.io/Terstik_faer_bar/" target="_blank" rel="noopener noreferrer">Открыть сайт <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app" data-project-card="it-english" style="--delay: 80ms">
+            <button class="project-media" type="button" data-project="it-english" aria-label="Открыть кейс IT English Lab">
+              <img src="assets/project-it-english.webp" alt="Интерфейс образовательной платформы IT English Lab" width="1440" height="1000" loading="lazy">
+              <span class="media-shade" aria-hidden="true"></span>
+              <span class="project-index">02 / 04</span>
+              <span class="media-open" aria-hidden="true">↗</span>
+              <span class="media-caption">IT ENGLISH LAB</span>
+            </button>
+            <div class="project-info">
+              <p class="project-category">EDTECH WEB APP · PRODUCT</p>
+              <h3>IT English Lab</h3>
+              <p class="project-lead">Учёба без скучных интерфейсов.</p>
+              <p class="project-description">Платформа для изучения IT-английского: 15 юнитов, тренажёры, экзамены, аналитика и удобная мобильная навигация.</p>
+              <div class="project-tags"><span>Web app</span><span>EdTech</span><span>Responsive</span></div>
+              <div class="project-actions">
+                <button class="case-link" type="button" data-project="it-english">Смотреть кейс <span aria-hidden="true">↗</span></button>
+                <a class="text-link" href="https://arthur404-max.github.io/IT_ENGLISH_EXAM/" target="_blank" rel="noopener noreferrer">Открыть сайт <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai" data-project-card="1c-ai" style="--delay: 160ms">
+            <button class="project-media" type="button" data-project="1c-ai" aria-label="Открыть кейс AI-помощника 1С">
+              <img src="assets/project-1c.webp" alt="Интерфейс AI-помощника по данным 1С" width="1440" height="1000" loading="lazy">
+              <span class="media-shade" aria-hidden="true"></span>
+              <span class="project-index">03 / 04</span>
+              <span class="media-open" aria-hidden="true">↗</span>
+              <span class="media-caption">1C AI ASSISTANT</span>
+            </button>
+            <div class="project-info">
+              <p class="project-category">AI INTERFACE · DEMO</p>
+              <h3>1C AI Assistant</h3>
+              <p class="project-lead">Сложные данные. Простые ответы.</p>
+              <p class="project-description">Демо AI-помощника, который отвечает на вопросы о бизнесе на понятном языке и учитывает роль пользователя.</p>
+              <div class="project-tags"><span>AI</span><span>Dashboard</span><span>UX/UI</span></div>
+              <div class="project-actions">
+                <button class="case-link" type="button" data-project="1c-ai">Смотреть кейс <span aria-hidden="true">↗</span></button>
+                <a class="text-link" href="https://arthur404-max.github.io/test-1c-demo/" target="_blank" rel="noopener noreferrer">Открыть сайт <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card--wide reveal" data-category="landing" data-project-card="buton-flowers" style="--delay: 80ms">
+            <button class="project-media" type="button" data-project="buton-flowers" aria-label="Открыть кейс цветочной мастерской Бутон">
+              <img src="assets/project-boutique.webp" alt="Сайт цветочной мастерской Бутон с каталогом букетов" width="1440" height="1000" loading="lazy">
+              <span class="media-shade" aria-hidden="true"></span>
+              <span class="project-index">04 / 04</span>
+              <span class="media-open" aria-hidden="true">↗</span>
+              <span class="media-caption">BUTON — FLOWER STUDIO</span>
+            </button>
+            <div class="project-info">
+              <p class="project-category">FLORAL LANDING · COMMERCE</p>
+              <h3>Бутон</h3>
+              <p class="project-lead">Чувства, которые можно заказать.</p>
+              <p class="project-description">Сайт цветочной мастерской с editorial-подачей, каталогом сезонных букетов, галереей работ, информацией о доставке и удобной формой заказа.</p>
+              <div class="project-tags"><span>Лендинг</span><span>Каталог</span><span>UX/UI</span></div>
+              <div class="project-actions">
+                <button class="case-link" type="button" data-project="buton-flowers">Смотреть кейс <span aria-hidden="true">↗</span></button>
+                <a class="text-link" href="https://arthur404-max.github.io/buton-flowers/" target="_blank" rel="noopener noreferrer">Открыть сайт <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-heading reveal">
+            <p class="section-kicker"><span>02</span> ABOUT ME</p>
+            <h2 id="about-title">Не просто красиво.<br><em>Работает.</em></h2>
+          </div>
+          <div class="about-copy reveal" style="--delay: 100ms">
+            <p class="about-lead">Мне интересно пространство, где дизайн встречается с технологиями — и идея становится продуктом, которым удобно пользоваться.</p>
+            <p>Я уделяю внимание не только внешнему виду, но и логике: понятной навигации, быстрой загрузке, адаптивности, доступности и тем маленьким деталям, которые создают ощущение качества.</p>
+            <div class="about-signature"><span>ARTHUR</span><small>DESIGN MIND / DEVELOPER SOUL</small></div>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle reveal"><span>01</span><h3>Смысл прежде декора</h3><p>Каждый элемент отвечает на задачу и помогает пользователю быстрее понять продукт.</p></article>
+          <article class="principle reveal" style="--delay: 80ms"><span>02</span><h3>Детали создают характер</h3><p>Типографика, ритм, цвет и motion складываются в цельный узнаваемый опыт.</p></article>
+          <article class="principle reveal" style="--delay: 160ms"><span>03</span><h3>Качество на каждом экране</h3><p>От большого десктопа до телефона — интерфейс остаётся удобным и выразительным.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-kicker"><span>03</span> EXPERTISE</p>
+            <h2 id="services-title">От первого экрана<br>до последней <em>анимации.</em></h2>
+          </div>
+          <p class="section-intro">Могу взять проект целиком или подключиться к отдельной части — от структуры и прототипа до готового интерфейса.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top"><span>01</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Frontend-разработка</h3>
+            <p>Чистая, быстрая и адаптивная реализация сайтов и веб-приложений.</p>
+            <div class="service-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+          <article class="service-card reveal" style="--delay: 80ms">
+            <div class="service-top"><span>02</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M3 9h18M9 9v12" stroke="currentColor" stroke-width="1.5"/></svg></div>
+            <h3>UI/UX дизайн</h3>
+            <p>Понятная структура, выразительная визуальная система и удобные пользовательские сценарии.</p>
+            <div class="service-tags"><span>Wireframe</span><span>UI Kit</span><span>Prototype</span></div>
+          </article>
+          <article class="service-card reveal" style="--delay: 160ms">
+            <div class="service-top"><span>03</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7L4 8.5M4 4v4.5h4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="m10 8 6 4-6 4V8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+            <h3>Motion & интерактив</h3>
+            <p>Микроанимации и живые состояния, которые делают интерфейс осязаемым и запоминающимся.</p>
+            <div class="service-tags"><span>Hover</span><span>Scroll</span><span>Transitions</span></div>
+          </article>
+          <article class="service-card reveal" style="--delay: 240ms">
+            <div class="service-top"><span>04</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.4 8 8 9 4.6-1 8-4 8-9V7l-8-4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Полировка продукта</h3>
+            <p>Аудит интерфейса, адаптивность, доступность и внимание к рабочим мелочам.</p>
+            <div class="service-tags"><span>Responsive</span><span>A11y</span><span>QA</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-kicker"><span>04</span> APPROACH</p>
+            <h2 id="process-title">Понятный процесс.<br><em>Сильный результат.</em></h2>
+          </div>
+          <p class="section-intro">Без магии и лишних согласований. Прозрачные этапы, быстрые итерации и фокус на результате.</p>
+        </div>
+        <div class="process-list">
+          <article class="process-item reveal"><span>01</span><h3>Погружаюсь</h3><p>Разбираюсь в задаче, аудитории и целях. Определяю, какой опыт действительно нужен продукту.</p></article>
+          <article class="process-item reveal" style="--delay: 80ms"><span>02</span><h3>Проектирую</h3><p>Собираю структуру, визуальный язык и ключевые сценарии. Проверяю идею до разработки.</p></article>
+          <article class="process-item reveal" style="--delay: 160ms"><span>03</span><h3>Собираю и полирую</h3><p>Реализую интерфейс, добавляю motion и довожу каждый экран до состояния «можно запускать».</p></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="stack-band" aria-label="Технологии и инструменты">
+      <div class="stack-track">
+        <div class="stack-group"><span>HTML5</span><i>✳</i><span>CSS3</span><i>✳</i><span>JAVASCRIPT</span><i>✳</i><span>UI/UX</span><i>✳</i><span>RESPONSIVE</span><i>✳</i><span>GIT</span><i>✳</i></div>
+        <div class="stack-group" aria-hidden="true"><span>HTML5</span><i>✳</i><span>CSS3</span><i>✳</i><span>JAVASCRIPT</span><i>✳</i><span>UI/UX</span><i>✳</i><span>RESPONSIVE</span><i>✳</i><span>GIT</span><i>✳</i></div>
+      </div>
+    </div>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-orbit" aria-hidden="true"><span>A</span><i></i><i></i></div>
+          <div class="contact-content">
+            <p class="section-kicker"><span>05</span> LET'S CREATE</p>
+            <h2 id="contact-title">Есть идея?<br>Давайте сделаем<br><em>что-то классное.</em></h2>
+            <p class="contact-description">Каждый сильный проект начинается с идеи. Если она уже есть — можно переходить к делу.</p>
+            <div class="contact-actions">
+              <a class="button button--primary" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
+              <a class="button button--ghost" href="#process">Как я работаю <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="contact-note"><span class="status-dot" aria-hidden="true"></span> От идеи до результата — без лишнего шума</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand brand--footer" href="#top" aria-label="Arthur — наверх">
+        <span class="brand-mark">A<span>.</span></span>
+        <span class="brand-text">ARTHUR<small>FRONTEND DEVELOPER</small></span>
+      </a>
+      <p>© <span id="current-year">2026</span> Arthur. Сделано с вниманием к деталям.</p>
+      <a class="footer-top" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Вернуться наверх" hidden>↑</button>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Закрыть кейс">×</button>
+    <div class="dialog-content" id="dialog-content"></div>
+  </dialog>
+
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</body>
+</html>
