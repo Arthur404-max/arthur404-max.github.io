@@ -117,9 +117,34 @@ const header = document.querySelector(".site-header");
 const progressBar = document.querySelector(".scroll-progress span");
 const menuToggle = document.querySelector(".menu-toggle");
 const mobileMenu = document.querySelector(".mobile-menu");
+const themeToggle = document.querySelector("[data-theme-toggle]");
 const dialog = document.querySelector("#project-dialog");
 const dialogContent = document.querySelector("#dialog-content");
 const inertRegions = [document.querySelector("main"), document.querySelector(".site-footer")];
+
+function syncThemeUI() {
+  if (!themeToggle) return;
+  const isDark = document.documentElement.dataset.theme === "dark";
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+  themeToggle.setAttribute("aria-label", isDark ? "Включить светлую тему" : "Включить тёмную тему");
+}
+
+function setTheme(next) {
+  const theme = next === "dark" ? "dark" : "light";
+  document.documentElement.dataset.theme = theme;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.content = theme === "dark" ? "#09090b" : "#fafaf9";
+  try {
+    localStorage.setItem("arthur_portfolio_theme", theme);
+  } catch {}
+  syncThemeUI();
+}
+
+themeToggle?.addEventListener("click", () => {
+  setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+});
+
+syncThemeUI();
 
 function updateScrollState() {
   const scrollTop = window.scrollY;
@@ -232,7 +257,7 @@ filterButtons.forEach(button => {
       if (visible) visibleCount += 1;
     });
 
-    projectCount.textContent = `${String(visibleCount).padStart(2, "0")} ${projectWord(visibleCount)}`;
+    projectCount.textContent = `${visibleCount} ${projectWord(visibleCount)}`;
   });
 });
 
@@ -259,7 +284,7 @@ function openProject(key) {
         <div><dt>Стек</dt><dd>${project.stack}</dd></div>
       </dl>
       <ul class="dialog-features">
-        ${project.features.map((feature, index) => `<li><span>0${index + 1}</span>${feature}</li>`).join("")}
+        ${project.features.map(feature => `<li><span aria-hidden="true">—</span>${feature}</li>`).join("")}
       </ul>
       <div class="dialog-actions">
         <a class="button button--primary" href="${project.url}" target="_blank" rel="noopener noreferrer">Открыть проект ↗</a>
