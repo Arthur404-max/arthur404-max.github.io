@@ -224,7 +224,7 @@ const sectionObserver = new IntersectionObserver(entries => {
   });
 }, { rootMargin: "-25% 0px -60% 0px", threshold: 0 });
 
-document.querySelectorAll("#projects, #about, #services, #process").forEach(section => {
+document.querySelectorAll("#projects, #formats, #stack, #contact").forEach(section => {
   sectionObserver.observe(section);
 });
 

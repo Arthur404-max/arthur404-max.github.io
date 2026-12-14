@@ -147,9 +147,9 @@
 
       <nav class="desktop-nav" aria-label="Основная навигация">
         <a href="#projects" data-nav="projects">Проекты</a>
-        <a href="#about" data-nav="about">Подход</a>
-        <a href="#services" data-nav="services">Компетенции</a>
-        <a href="#process" data-nav="process">Процесс</a>
+        <a href="#formats" data-nav="formats">Форматы и сроки</a>
+        <a href="#stack" data-nav="stack">Стек</a>
+        <a href="#contact" data-nav="contact">Контакты</a>
       </nav>
 
       <div class="header-actions">
@@ -168,9 +168,9 @@
   <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Меню" hidden>
     <nav aria-label="Мобильная навигация">
       <a href="#projects">Проекты</a>
-      <a href="#about">Подход</a>
-      <a href="#services">Компетенции</a>
-      <a href="#process">Процесс</a>
+      <a href="#formats">Форматы и сроки</a>
+      <a href="#stack">Стек</a>
+      <a href="#contact">Контакты</a>
       <a href="https://t.me/y404xx" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
       <a href="https://github.com/Arthur404-max" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </nav>
@@ -178,36 +178,43 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-layout">
-        <div class="hero-copy">
-          <p class="eyebrow">Frontend · Full-stack · UI/UX</p>
-          <h1 id="hero-title">Делаю сайты и веб-сервисы, которые решают задачи бизнеса.</h1>
-          <p class="hero-description">
-            Привет, я Артур. Проектирую и разрабатываю коммерческие сайты, интернет-магазины и интерфейсы веб-приложений — от структуры и дизайна до публикации.
-          </p>
-          <div class="hero-actions">
-            <a class="button button--primary" href="#projects">Смотреть проекты</a>
-            <a class="text-link" href="https://t.me/y404xx" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a>
-          </div>
-          <dl class="hero-meta">
-            <div><dt>Проектов онлайн</dt><dd>6</dd></div>
-            <div><dt>Специализация</dt><dd>Web / UI / Full-stack</dd></div>
-            <div><dt>Актуальность</dt><dd>2026</dd></div>
-          </dl>
+      <div class="container">
+        <div class="hero-topline">
+          <p class="eyebrow">Артур · Веб-разработчик и UI/UX</p>
+          <p class="hero-status">Открыт к новым проектам · 2026</p>
         </div>
 
-        <figure class="hero-featured">
-          <button class="featured-frame" type="button" data-project="posadka" aria-label="Открыть кейс ПОСАДКА">
-            <span class="featured-bar">
-              <span>Избранный кейс</span>
-              <span>posadka-landing-shop ↗</span>
-            </span>
-            <img src="assets/project-posadka.webp" alt="Главный экран магазина и конструктора лендингов ПОСАДКА" width="1440" height="1000" fetchpriority="high" decoding="async">
-          </button>
-          <figcaption class="featured-caption">
-            <strong>ПОСАДКА</strong> — витрина и конструктор лендингов с живым превью (включая строительный кейс NORD STROY).
-          </figcaption>
-        </figure>
+        <h1 id="hero-title">
+          Сайты и веб-сервисы
+          <span>под ключ для бизнеса.</span>
+        </h1>
+
+        <div class="hero-lower">
+          <div class="hero-copy">
+            <p class="hero-description">
+              Проектирую и собираю коммерческие сайты, каталоги с админ-панелью, онлайн-калькуляторы смет и веб-приложения. Полный цикл в одних руках: от структуры и дизайна до публикации и технической SEO-базы.
+            </p>
+            <div class="hero-actions">
+              <a class="button button--primary" href="#projects">Смотреть кейсы</a>
+              <a class="text-link" href="https://t.me/y404xx" target="_blank" rel="noopener noreferrer">Обсудить задачу в Telegram ↗</a>
+            </div>
+          </div>
+
+          <dl class="hero-ledger">
+            <div>
+              <dt>Срок запуска</dt>
+              <dd>5–14 дней</dd>
+            </div>
+            <div>
+              <dt>Живые кейсы</dt>
+              <dd>6 проектов онлайн</dd>
+            </div>
+            <div>
+              <dt>Ключевой стек</dt>
+              <dd>Next.js · React · FastAPI</dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </section>
 
@@ -215,10 +222,10 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">Проекты</p>
-            <h2 id="projects-title">Опубликованные работы</h2>
+            <p class="eyebrow">Избранные работы</p>
+            <h2 id="projects-title">Опубликованные проекты</h2>
           </div>
-          <p class="section-intro">Шесть живых проектов на GitHub Pages: лендинги, интернет-магазины с админ-панелью, образовательная платформа и AI-интерфейс.</p>
+          <p class="section-intro">Все кейсы можно открыть и проверить вживую — от онлайн-калькулятора строительной компании до рабочей админ-панели интернет-магазина.</p>
         </div>
 
         <div class="project-toolbar">
@@ -232,45 +239,85 @@
         </div>
 
         <div class="projects-grid" id="projects-grid">
-          <article class="project-card" data-category="landing" data-project-card="posadka">
-            <button class="project-media" type="button" data-project="posadka" aria-label="Открыть кейс ПОСАДКА">
-              <img src="assets/project-posadka.webp" alt="Магазин и конструктор лендингов ПОСАДКА" width="1440" height="1000" loading="lazy">
+          <!-- Flagship Case 1 -->
+          <article class="project-card project-card--featured" data-category="landing" data-project-card="posadka">
+            <button class="project-stage" type="button" data-project="posadka" aria-label="Открыть подробный кейс ПОСАДКА">
+              <span class="stage-window">
+                <span class="stage-bar">
+                  <span class="stage-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="stage-url">posadka-landing-shop</span>
+                  <span class="stage-hint">Кейс ↗</span>
+                </span>
+                <img src="assets/project-posadka.webp" alt="Главный экран магазина и конструктора лендингов ПОСАДКА" width="1440" height="1000" fetchpriority="high" decoding="async">
+              </span>
             </button>
             <div class="project-info">
               <div class="project-top">
-                <span>Магазин и конструктор</span>
+                <span>Флагманский кейс · Магазин и конструктор</span>
                 <span>HTML · CSS · JS</span>
               </div>
-              <h3>ПОСАДКА</h3>
-              <p class="project-description">Витрина и конструктор лендингов с 6 дизайн-системами, живым редактированием, генерацией брифа и строительным кейсом NORD STROY с калькулятором сметы.</p>
+              <h3>ПОСАДКА + кейс стройкомпании NORD STROY</h3>
+              <p class="project-description">
+                Витрина авторских лендингов и интерактивный конструктор с живым редактированием текстов, палитры и экспортом брифа. Внутри — полноценный кейс строительной компании NORD STROY.
+              </p>
+              <ul class="project-highlights">
+                <li>6 самостоятельных дизайн-систем с адаптивным живым превью</li>
+                <li>Строительный кейс с фильтром объектов и онлайн-калькулятором сметы</li>
+                <li>Быстрый поиск (⌘K), светлая/тёмная тема и нулевой вес зависимостей</li>
+              </ul>
               <div class="project-actions">
-                <a class="text-link" href="https://arthur404-max.github.io/posadka-landing-shop/" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a>
-                <button class="muted-link" type="button" data-project="posadka">Подробнее о кейсе</button>
+                <a class="text-link" href="https://arthur404-max.github.io/posadka-landing-shop/preview.html?template=nord" target="_blank" rel="noopener noreferrer">Кейс NORD STROY ↗</a>
+                <a class="text-link" href="https://arthur404-max.github.io/posadka-landing-shop/" target="_blank" rel="noopener noreferrer">Открыть магазин ↗</a>
+                <button class="muted-link" type="button" data-project="posadka">Детали</button>
               </div>
             </div>
           </article>
 
-          <article class="project-card" data-category="commerce" data-project-card="cvetotishina">
-            <button class="project-media" type="button" data-project="cvetotishina" aria-label="Открыть кейс ЦветоТишина">
-              <img src="assets/project-cvetotishina.webp" alt="Интернет-магазин цветов ЦветоТишина" width="1440" height="1000" loading="lazy">
+          <!-- Flagship Case 2 -->
+          <article class="project-card project-card--featured" data-category="commerce" data-project-card="cvetotishina">
+            <button class="project-stage" type="button" data-project="cvetotishina" aria-label="Открыть подробный кейс ЦветоТишина">
+              <span class="stage-window">
+                <span class="stage-bar">
+                  <span class="stage-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="stage-url">flower-and-silents</span>
+                  <span class="stage-hint">Кейс ↗</span>
+                </span>
+                <img src="assets/project-cvetotishina.webp" alt="Интернет-магазин цветов ЦветоТишина" width="1440" height="1000" loading="lazy" decoding="async">
+              </span>
             </button>
             <div class="project-info">
               <div class="project-top">
-                <span>Интернет-магазин</span>
+                <span>Флагманский кейс · E-commerce + Админка</span>
                 <span>React · TS · NestJS</span>
               </div>
               <h3>ЦветоТишина</h3>
-              <p class="project-description">Интернет-магазин с каталогом, поиском, корзиной, оформлением и статусами заказов, а также рабочей панелью администратора для управления товарами.</p>
+              <p class="project-description">
+                Полнофункциональный интернет-магазин с витриной, поиском, корзиной, расчётом доставки и рабочей панелью администратора. В репозитории собран серверный контур на PostgreSQL и Docker.
+              </p>
+              <ul class="project-highlights">
+                <li>Каталог с категориями, поиском, сортировкой и карточками товаров</li>
+                <li>Оформление заказа и отдельная страница отслеживания статуса</li>
+                <li>Рабочая админ-панель управления товарами, фото и заказами</li>
+              </ul>
               <div class="project-actions">
-                <a class="text-link" href="https://arthur404-max.github.io/Flower_and_Silents/" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a>
-                <button class="muted-link" type="button" data-project="cvetotishina">Подробнее о кейсе</button>
+                <a class="text-link" href="https://arthur404-max.github.io/Flower_and_Silents/" target="_blank" rel="noopener noreferrer">Открыть витрину ↗</a>
+                <a class="text-link" href="https://arthur404-max.github.io/Flower_and_Silents/#/admin" target="_blank" rel="noopener noreferrer">Админ-панель ↗</a>
+                <button class="muted-link" type="button" data-project="cvetotishina">Детали</button>
               </div>
             </div>
           </article>
 
+          <!-- Supporting Case 3 -->
           <article class="project-card" data-category="landing" data-project-card="faer">
-            <button class="project-media" type="button" data-project="faer" aria-label="Открыть кейс FAER">
-              <img src="assets/project-faer.webp" alt="Лендинг коктейль-бара FAER" width="1440" height="1000" loading="lazy">
+            <button class="project-stage" type="button" data-project="faer" aria-label="Открыть кейс FAER">
+              <span class="stage-window">
+                <span class="stage-bar">
+                  <span class="stage-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="stage-url">terstik-faer-bar</span>
+                  <span class="stage-hint">Кейс ↗</span>
+                </span>
+                <img src="assets/project-faer.webp" alt="Лендинг коктейль-бара FAER" width="1440" height="1000" loading="lazy" decoding="async">
+              </span>
             </button>
             <div class="project-info">
               <div class="project-top">
@@ -281,14 +328,22 @@
               <p class="project-description">Сайт коктейль-бара с фаер-шоу: выразительная подача меню и программы, галерея зала и пошаговая форма бронирования столиков.</p>
               <div class="project-actions">
                 <a class="text-link" href="https://arthur404-max.github.io/Terstik_faer_bar/" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a>
-                <button class="muted-link" type="button" data-project="faer">Подробнее о кейсе</button>
+                <button class="muted-link" type="button" data-project="faer">Подробнее</button>
               </div>
             </div>
           </article>
 
+          <!-- Supporting Case 4 -->
           <article class="project-card" data-category="app" data-project-card="it-english">
-            <button class="project-media" type="button" data-project="it-english" aria-label="Открыть кейс IT English Lab">
-              <img src="assets/project-it-english.webp" alt="Образовательная платформа IT English Lab" width="1440" height="1000" loading="lazy">
+            <button class="project-stage" type="button" data-project="it-english" aria-label="Открыть кейс IT English Lab">
+              <span class="stage-window">
+                <span class="stage-bar">
+                  <span class="stage-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="stage-url">it-english-exam</span>
+                  <span class="stage-hint">Кейс ↗</span>
+                </span>
+                <img src="assets/project-it-english.webp" alt="Образовательная платформа IT English Lab" width="1440" height="1000" loading="lazy" decoding="async">
+              </span>
             </button>
             <div class="project-info">
               <div class="project-top">
@@ -299,14 +354,22 @@
               <p class="project-description">Образовательная платформа для изучения IT-английского: 15 структурированных юнитов, тренажёры, экзаменационный режим и аналитика прогресса.</p>
               <div class="project-actions">
                 <a class="text-link" href="https://arthur404-max.github.io/IT_ENGLISH_EXAM/" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a>
-                <button class="muted-link" type="button" data-project="it-english">Подробнее о кейсе</button>
+                <button class="muted-link" type="button" data-project="it-english">Подробнее</button>
               </div>
             </div>
           </article>
 
+          <!-- Supporting Case 5 -->
           <article class="project-card" data-category="app" data-project-card="1c-ai">
-            <button class="project-media" type="button" data-project="1c-ai" aria-label="Открыть кейс 1C AI Assistant">
-              <img src="assets/project-1c.webp" alt="Интерфейс AI-помощника по данным 1С" width="1440" height="1000" loading="lazy">
+            <button class="project-stage" type="button" data-project="1c-ai" aria-label="Открыть кейс 1C AI Assistant">
+              <span class="stage-window">
+                <span class="stage-bar">
+                  <span class="stage-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="stage-url">test-1c-demo</span>
+                  <span class="stage-hint">Кейс ↗</span>
+                </span>
+                <img src="assets/project-1c.webp" alt="Интерфейс AI-помощника по данным 1С" width="1440" height="1000" loading="lazy" decoding="async">
+              </span>
             </button>
             <div class="project-info">
               <div class="project-top">
@@ -317,14 +380,22 @@
               <p class="project-description">Демо AI-ассистента по данным 1С:УАТ: ответы на бизнес-вопросы на понятном языке, ключевые показатели и разграничение прав по ролям.</p>
               <div class="project-actions">
                 <a class="text-link" href="https://arthur404-max.github.io/test-1c-demo/" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a>
-                <button class="muted-link" type="button" data-project="1c-ai">Подробнее о кейсе</button>
+                <button class="muted-link" type="button" data-project="1c-ai">Подробнее</button>
               </div>
             </div>
           </article>
 
+          <!-- Supporting Case 6 -->
           <article class="project-card" data-category="commerce" data-project-card="buton-flowers">
-            <button class="project-media" type="button" data-project="buton-flowers" aria-label="Открыть кейс Бутон">
-              <img src="assets/project-boutique.webp" alt="Сайт цветочной мастерской Бутон" width="1440" height="1000" loading="lazy">
+            <button class="project-stage" type="button" data-project="buton-flowers" aria-label="Открыть кейс Бутон">
+              <span class="stage-window">
+                <span class="stage-bar">
+                  <span class="stage-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="stage-url">buton-flowers</span>
+                  <span class="stage-hint">Кейс ↗</span>
+                </span>
+                <img src="assets/project-boutique.webp" alt="Сайт цветочной мастерской Бутон" width="1440" height="1000" loading="lazy" decoding="async">
+              </span>
             </button>
             <div class="project-info">
               <div class="project-top">
@@ -335,7 +406,7 @@
               <p class="project-description">Сайт цветочной мастерской с editorial-подачей, каталогом сезонных букетов, галереей работ, условиями доставки и удобной формой заказа.</p>
               <div class="project-actions">
                 <a class="text-link" href="https://arthur404-max.github.io/buton-flowers/" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a>
-                <button class="muted-link" type="button" data-project="buton-flowers">Подробнее о кейсе</button>
+                <button class="muted-link" type="button" data-project="buton-flowers">Подробнее</button>
               </div>
             </div>
           </article>
@@ -343,94 +414,106 @@
       </div>
     </section>
 
-    <section class="section section--tinted" id="about" aria-labelledby="about-title">
+    <section class="section section--tinted" id="formats" aria-labelledby="formats-title">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">Подход</p>
-            <h2 id="about-title">Сначала смысл и логика, потом оформление</h2>
+            <p class="eyebrow">Форматы и сроки</p>
+            <h2 id="formats-title">Что делаю и за сколько дней</h2>
           </div>
-          <p class="section-intro">
-            Уделяю внимание не только визуальной части, но и тому, как сайт работает в реальных условиях: скорость загрузки с телефона, понятная навигация, доступность и чистый код без лишних зависимостей.
-          </p>
+          <p class="section-intro">Фиксируем состав работ и график до старта. Каждый этап показываю по живой тестовой ссылке — вы контролируете результат без сюрпризов в дедлайн.</p>
         </div>
 
-        <ul class="spec-list">
-          <li>
-            <h3>Смысл прежде декора</h3>
-            <p>Каждый блок отвечает на конкретный вопрос клиента и ведёт к целевому действию без визуального шума.</p>
-          </li>
-          <li>
-            <h3>Типографика и структура</h3>
-            <p>Выверенная иерархия, контраст, аккуратные отступы и понятные таблицы вместо перегруженных эффектов.</p>
-          </li>
-          <li>
-            <h3>Качество на любом экране</h3>
-            <p>Адаптивная вёрстка, клавиатурная навигация и стабильная работа на десктопе и мобильных устройствах.</p>
-          </li>
-        </ul>
+        <div class="formats-table">
+          <article class="format-col">
+            <div class="format-head">
+              <h3>Лендинг и промо-сайт</h3>
+              <span class="format-term">4–7 дней</span>
+            </div>
+            <p class="format-for">Для запуска рекламы в Яндекс.Директ, презентации услуг, строительной или сервисной компании.</p>
+            <ul class="format-list">
+              <li>Структура, прототип и чистый адаптивный интерфейс</li>
+              <li>Формы заявок, квиз или онлайн-калькулятор в Telegram / CRM</li>
+              <li>Скорость 90+ PageSpeed, SEO-мета, Schema.org и перенос на домен</li>
+            </ul>
+          </article>
+
+          <article class="format-col">
+            <div class="format-head">
+              <h3>Корпоративный сайт и каталог</h3>
+              <span class="format-term">7–14 дней</span>
+            </div>
+            <p class="format-for">Для компаний с каталогом объектов, типовых проектов домов, услуг или товаров.</p>
+            <ul class="format-list">
+              <li>Многостраничная ЧПУ-структура под SEO и ответы нейросетей</li>
+              <li>Фильтры, карточки объектов, корзина или расчёт сметы</li>
+              <li>Админ-панель: менеджер сам добавляет проекты, фото и цены</li>
+            </ul>
+          </article>
+
+          <article class="format-col">
+            <div class="format-head">
+              <h3>Веб-приложение и интеграции</h3>
+              <span class="format-term">от 10 дней</span>
+            </div>
+            <p class="format-for">Личные кабинеты, конструкторы смет и PDF-КП, внутренние дашборды и AI-инструменты.</p>
+            <ul class="format-list">
+              <li>Frontend на Next.js / React + TypeScript с модульным UI</li>
+              <li>Backend на FastAPI / NestJS, PostgreSQL, роли и аудит</li>
+              <li>Интеграции с API, Telegram, 1С и разворачивание в Docker</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="workflow-strip" aria-label="Порядок работы">
+          <div>
+            <strong>Разбор ТЗ и смета</strong>
+            <span>В первый день согласовываем структуру, стек и точные сроки.</span>
+          </div>
+          <div>
+            <strong>Ежедневный прогресс</strong>
+            <span>Промежуточные версии всегда доступны по живой тестовой ссылке.</span>
+          </div>
+          <div>
+            <strong>Релиз под ключ</strong>
+            <span>Тестирую на смартфонах, переношу на ваш хостинг и передаю исходники.</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="services" aria-labelledby="services-title">
+    <section class="section" id="stack" aria-labelledby="stack-title">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">Компетенции</p>
-            <h2 id="services-title">Чем могу быть полезен</h2>
+            <p class="eyebrow">Технологии</p>
+            <h2 id="stack-title">Стек и инженерная база</h2>
           </div>
-          <p class="section-intro">Беру проект целиком — от структуры и прототипа до деплоя — или подключаюсь на этап разработки интерфейса.</p>
+          <p class="section-intro">Выбираю инструменты под задачу бизнеса: лёгкую статику для максимальной скорости лендинга или full-stack архитектуру под каталог и админку.</p>
         </div>
 
         <dl class="stack-table">
           <div class="stack-row">
-            <dt>Frontend-разработка</dt>
-            <dd>Адаптивные лендинги, корпоративные сайты и SPA-интерфейсы с быстрой загрузкой и базовой SEO-структурой.</dd>
+            <dt>Frontend</dt>
+            <dd>SSR/SSG и адаптивные интерфейсы с быстрой загрузкой и чистой семантикой.</dd>
             <dd class="stack-tags">Next.js · React · TypeScript · HTML5 · CSS3</dd>
           </div>
           <div class="stack-row">
-            <dt>Интернет-магазины и каталоги</dt>
-            <dd>Фильтры, карточки товаров/объектов, корзина, калькуляторы стоимости, статусы заказов и панели администратора.</dd>
-            <dd class="stack-tags">FastAPI · NestJS · PostgreSQL · Prisma · Docker</dd>
+            <dt>Backend и базы данных</dt>
+            <dd>REST API, админ-панели, генерация PDF-смет, роли пользователей и фоновые задачи.</dd>
+            <dd class="stack-tags">FastAPI · NestJS · PostgreSQL · Prisma · Redis</dd>
           </div>
           <div class="stack-row">
-            <dt>UI/UX проектирование</dt>
-            <dd>Структура страниц, пользовательские сценарии, аккуратная дизайн-система и интерактивные прототипы.</dd>
-            <dd class="stack-tags">Wireframes · UI Kit · A11y · Responsive</dd>
+            <dt>SEO / GEO и производительность</dt>
+            <dd>Чистый HTML-рендеринг, Schema.org (JSON-LD), Open Graph, sitemap, robots и llms.txt.</dd>
+            <dd class="stack-tags">Core Web Vitals · JSON-LD · WebP · A11y</dd>
           </div>
           <div class="stack-row">
             <dt>Интеграции и запуск</dt>
-            <dd>Формы заявок в Telegram и CRM, аналитика, настройка домена, SSL и публикация на хостинг или VPS.</dd>
-            <dd class="stack-tags">Git · GitHub Pages · Nginx · REST API</dd>
+            <dd>Заявки в Telegram, AmoCRM и Битрикс24, Яндекс.Метрика, SSL и контейнеризация.</dd>
+            <dd class="stack-tags">Docker · Nginx · GitHub Pages · Telegram API</dd>
           </div>
         </dl>
-      </div>
-    </section>
-
-    <section class="section section--tinted" id="process" aria-labelledby="process-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">Процесс</p>
-            <h2 id="process-title">Понятные этапы без лишних пауз</h2>
-          </div>
-          <p class="section-intro">Фиксируем задачу, показываю промежуточные результаты по тестовой ссылке и довожу сайт до готового запуска.</p>
-        </div>
-
-        <ul class="spec-list">
-          <li>
-            <h3>Разбор задачи и структура</h3>
-            <p>Изучаю ТЗ, аудиторию и целевое действие. Согласовываем состав экранов, стек и точный график работ.</p>
-          </li>
-          <li>
-            <h3>Дизайн и сборка</h3>
-            <p>Собираю ключевые экраны, подключаю каталоги, калькуляторы, формы и адаптив под смартфоны.</p>
-          </li>
-          <li>
-            <h3>Проверка и публикация</h3>
-            <p>Тестирую скорость, формы и отображение на разных экранах, переношу на ваш хостинг и передаю исходники.</p>
-          </li>
-        </ul>
       </div>
     </section>
 
@@ -439,8 +522,8 @@
         <div class="contact-panel">
           <div>
             <p class="eyebrow">Контакты</p>
-            <h2 id="contact-title">Есть задача? Обсудим детали и сроки.</h2>
-            <p class="contact-description">Открыт к проектам по разработке сайтов, лендингов, каталогов и веб-приложений под ключ.</p>
+            <h2 id="contact-title">Есть задача? Пришлите ТЗ — оценю сроки и бюджет.</h2>
+            <p class="contact-description">Отвечаю в Telegram быстро: предложу подходящий стек, структуру сайта и понятный план запуска.</p>
           </div>
           <div class="contact-actions">
             <a class="button button--primary" href="https://t.me/y404xx" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a>
