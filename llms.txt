@@ -1,0 +1,21 @@
+# Arthur — Веб-разработчик и UI/UX-дизайнер
+
+> Портфолио веб-разработчика Артура: коммерческие сайты под ключ, лендинги, интернет-магазины с админ-панелью, калькуляторы смет и веб-приложения.
+
+- Сайт: https://arthur404-max.github.io/
+- Telegram: https://t.me/y404xx
+- GitHub: https://github.com/Arthur404-max
+
+## Специализация и стек
+- **Frontend:** Next.js, React, TypeScript, HTML5, CSS3, JavaScript, адаптивная вёрстка, базовая SEO/GEO-оптимизация.
+- **Backend и каталоги:** FastAPI, NestJS, PostgreSQL, Prisma, Docker, админ-панели, онлайн-калькуляторы смет, интеграция форм в Telegram и CRM.
+- **UI/UX:** структура страниц, дизайн-системы, доступность (A11y), прототипирование.
+
+## Опубликованные проекты
+- [ПОСАДКА](https://arthur404-max.github.io/posadka-landing-shop/): Витрина и интерактивный конструктор лендингов с 6 дизайн-системами и экспортом брифа.
+- [NORD STROY (кейс строительной компании)](https://arthur404-max.github.io/posadka-landing-shop/preview.html?template=nord): Сайт архитектурно-строительной компании с фильтром объектов по технологии (монолит, газобетон, брус), этапами строительства и онлайн-калькулятором сметы.
+- [ЦветоТишина](https://arthur404-max.github.io/Flower_and_Silents/): Интернет-магазин цветов на React + TypeScript с каталогом, корзиной, статусами заказа и рабочей панелью администратора (`/Flower_and_Silents/#/admin`); серверный вариант на NestJS + PostgreSQL + Redis + Docker.
+- [FAER](https://arthur404-max.github.io/Terstik_faer_bar/): Имиджевый лендинг коктейль-бара с фаер-шоу, галереей и пошаговым бронированием.
+- [IT English Lab](https://arthur404-max.github.io/IT_ENGLISH_EXAM/): Образовательная веб-платформа для изучения IT-английского (15 юнитов, тренажёры, экзамены, аналитика).
+- [1C AI Assistant](https://arthur404-max.github.io/test-1c-demo/): Демо AI-ассистента по данным 1С:УАТ с ролевой моделью доступа и read-only аудитом.
+- [Бутон](https://arthur404-max.github.io/buton-flowers/): Коммерческий сайт цветочной мастерской с каталогом сезонных букетов и формой заказа.
