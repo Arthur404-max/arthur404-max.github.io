@@ -1,15 +1,60 @@
 const projects = {
+  posadka: {
+    title: "ПОСАДКА",
+    kicker: "LANDING STORE & BUILDER",
+    lead: "Витрина и конструктор лендингов с живым превью.",
+    image: "assets/project-posadka.webp",
+    alt: "Главный экран магазина и конструктора лендингов ПОСАДКА",
+    description: "Статический магазин авторских лендингов и интерактивный конструктор на чистом HTML/CSS/JS. Пользователь выбирает шаблон, настраивает палитру, типографику, тексты и секции в реальном времени, а затем скачивает готовый бриф. Внутри — 6 полноценных живых превью, включая сайт строительной компании NORD STROY с фильтром объектов и калькулятором сметы.",
+    role: "Дизайн, архитектура и разработка",
+    format: "Магазин + Конструктор / Web",
+    stack: "HTML5, CSS3, Vanilla JS, SVG",
+    features: [
+      "6 живых дизайн-систем с адаптивным превью",
+      "Конструктор с автосохранением и экспортом брифа",
+      "Кейс строительной компании NORD STROY с калькулятором сметы",
+      "Быстрый поиск (⌘K), светлая/тёмная тема и корзина"
+    ],
+    url: "https://arthur404-max.github.io/posadka-landing-shop/",
+    secondaryUrl: "https://arthur404-max.github.io/posadka-landing-shop/preview.html?template=nord",
+    secondaryLabel: "Открыть кейс NORD STROY ↗"
+  },
+  cvetotishina: {
+    title: "ЦветоТишина",
+    kicker: "E-COMMERCE & ADMIN PANEL",
+    lead: "Интернет-магазин цветов с каталогом и админ-панелью.",
+    image: "assets/project-cvetotishina.webp",
+    alt: "Главный экран интернет-магазина ЦветоТишина",
+    description: "Полнофункциональный интернет-магазин: витрина, каталог с поиском и сортировкой, корзина с пересчётом доставки, оформление и отслеживание статуса заказа, а также рабочая панель администратора для управления товарами, категориями и заказами. В репозитории также реализован полный серверный контур (NestJS, PostgreSQL, Redis, Docker, Nginx, Prometheus/Grafana).",
+    role: "Full-stack разработка и UI/UX",
+    format: "Интернет-магазин / Full-stack",
+    stack: "React 19, TypeScript, Vite, NestJS, Prisma, PostgreSQL",
+    features: [
+      "Каталог с поиском, фильтрами и сортировкой",
+      "Корзина, расчёт доставки и страница статуса заказа",
+      "Рабочая админ-панель управления товарами и заказами",
+      "Серверная версия в Docker с PostgreSQL и Redis"
+    ],
+    url: "https://arthur404-max.github.io/Flower_and_Silents/",
+    secondaryUrl: "https://arthur404-max.github.io/Flower_and_Silents/#/admin",
+    secondaryLabel: "Открыть админ-панель ↗"
+  },
   faer: {
     title: "FAER",
-    kicker: "IMMERSIVE LANDING",
+    kicker: "BRAND LANDING",
     lead: "Ночь, которая загорается.",
     image: "assets/project-faer.webp",
     alt: "Главный экран сайта FAER с фаер-шоу",
-    description: "Атмосферный лендинг для коктейль-бара с фаер-шоу. Кинематографичная фотография, выразительная типографика и тёплый свет создают нужное настроение, а интерактивные элементы помогают изучить меню, атмосферу и забронировать вечер.",
+    description: "Атмосферный лендинг для коктейль-бара с фаер-шоу. Выразительная типографика и фотография передают настроение площадки, а понятная навигация помогает изучить меню, расписание шоу и забронировать столик.",
     role: "Дизайн и разработка",
     format: "Лендинг / Brand experience",
-    focus: "Атмосфера, motion, конверсия",
-    features: ["Кинематографичный первый экран", "Интерактивная галерея", "Пошаговая форма бронирования", "Адаптивная мобильная версия"],
+    stack: "HTML5, CSS3, JavaScript",
+    features: [
+      "Выразительный первый экран и подача программы",
+      "Интерактивная галерея заведения",
+      "Пошаговая форма бронирования столиков",
+      "Адаптивная мобильная версия"
+    ],
     url: "https://arthur404-max.github.io/Terstik_faer_bar/"
   },
   "it-english": {
@@ -18,11 +63,16 @@ const projects = {
     lead: "Учёба без скучных интерфейсов.",
     image: "assets/project-it-english.webp",
     alt: "Главный экран образовательной платформы IT English Lab",
-    description: "Образовательная платформа для изучения английского в IT-сфере. Курс объединяет материалы, тренажёры, экзамены, аналитику прогресса и мобильную навигацию, чтобы обучение было последовательным и визуально понятным.",
+    description: "Образовательная платформа для изучения английского в IT-сфере. Объединяет учебные материалы, интерактивные тренажёры, экзаменационный режим, аналитику прогресса и удобную мобильную навигацию.",
     role: "UI/UX и frontend",
     format: "Веб-приложение / EdTech",
-    focus: "Обучение, прогресс, удобство",
-    features: ["15 структурированных юнитов", "Тренажёры и экзаменационные задания", "Аналитика учебного прогресса", "Удобная мобильная навигация"],
+    stack: "HTML5, CSS3, JavaScript, LocalStorage",
+    features: [
+      "15 структурированных учебных юнитов",
+      "Тренажёры терминов и экзаменационные задания",
+      "Аналитика учебного прогресса",
+      "Адаптивная мобильная навигация"
+    ],
     url: "https://arthur404-max.github.io/IT_ENGLISH_EXAM/"
   },
   "1c-ai": {
@@ -31,33 +81,40 @@ const projects = {
     lead: "Сложные данные. Простые ответы.",
     image: "assets/project-1c.webp",
     alt: "Интерфейс AI-помощника по данным 1С",
-    description: "Техническое демо AI-помощника по данным 1С:УАТ. Интерфейс переводит вопросы на язык бизнеса, показывает ключевые показатели в формате диалога и демонстрирует разграничение доступа для разных пользовательских ролей.",
+    description: "Демо AI-помощника по данным 1С:УАТ. Интерфейс переводит вопросы на язык бизнеса, показывает ключевые показатели в формате диалога и демонстрирует разграничение доступа для разных пользовательских ролей.",
     role: "Прототип интерфейса и frontend",
-    format: "AI-продукт / Демо",
-    focus: "Понятность, доверие, роли",
-    features: ["Диалог с AI-помощником", "Ключевые бизнес-показатели", "Ролевая модель доступа", "Read-only режим и аудит"],
+    format: "AI-продукт / Бизнес-демо",
+    stack: "HTML5, CSS3, JavaScript, Role-based UI",
+    features: [
+      "Диалог с AI-помощником по показателям компании",
+      "Структурированный вывод метрик и ответов",
+      "Ролевая модель доступа к данным",
+      "Read-only режим и журнал действий"
+    ],
     url: "https://arthur404-max.github.io/test-1c-demo/"
   },
   "buton-flowers": {
     title: "Бутон",
-    kicker: "FLORAL LANDING",
+    kicker: "FLORAL STUDIO",
     lead: "Чувства, которые можно заказать.",
     image: "assets/project-boutique.webp",
     alt: "Главный экран сайта цветочной мастерской Бутон",
-    description: "Сайт цветочной мастерской с editorial-подачей и тёплой визуальной системой. Каталог помогает выбрать настроение букета, галерея показывает характер работ, а форма заказа собирает повод, дату, бюджет и пожелания в один понятный сценарий.",
+    description: "Сайт цветочной мастерской с editorial-подачей и спокойной визуальной системой. Каталог помогает выбрать сезонный букет, галерея показывает работы мастерской, а форма заказа собирает повод, дату и бюджет в один понятный сценарий.",
     role: "Дизайн и разработка",
-    format: "Лендинг / Цветочная мастерская",
-    focus: "Эстетика, каталог, заявка",
-    features: ["Каталог букетов с фильтрами", "Галерея работ мастерской", "Информация о доставке", "Форма заказа цветов"],
+    format: "Коммерческий сайт / Каталог",
+    stack: "HTML5, CSS3, JavaScript",
+    features: [
+      "Каталог сезонных букетов с фильтрами",
+      "Галерея работ мастерской",
+      "Блок условий и сроков доставки",
+      "Удобная форма заказа букета"
+    ],
     url: "https://arthur404-max.github.io/buton-flowers/"
   }
 };
 
-const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const finePointer = window.matchMedia("(pointer: fine)").matches;
 const header = document.querySelector(".site-header");
 const progressBar = document.querySelector(".scroll-progress span");
-const backToTop = document.querySelector(".back-to-top");
 const menuToggle = document.querySelector(".menu-toggle");
 const mobileMenu = document.querySelector(".mobile-menu");
 const dialog = document.querySelector("#project-dialog");
@@ -69,10 +126,8 @@ function updateScrollState() {
   const scrollable = document.documentElement.scrollHeight - window.innerHeight;
   const progress = scrollable > 0 ? scrollTop / scrollable : 0;
 
-  header.classList.toggle("is-scrolled", scrollTop > 20);
+  header.classList.toggle("is-scrolled", scrollTop > 16);
   progressBar.style.transform = `scaleX(${progress})`;
-  backToTop.hidden = scrollTop < 650;
-  backToTop.classList.toggle("is-visible", scrollTop >= 650);
 }
 
 let scrollTicking = false;
@@ -88,10 +143,6 @@ window.addEventListener("scroll", () => {
 
 updateScrollState();
 
-backToTop.addEventListener("click", () => {
-  window.scrollTo({ top: 0, behavior: reducedMotion ? "auto" : "smooth" });
-});
-
 function setMenu(open) {
   menuToggle.setAttribute("aria-expanded", String(open));
   menuToggle.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
@@ -100,10 +151,7 @@ function setMenu(open) {
   inertRegions.forEach(region => { region.inert = open; });
 
   if (open) {
-    mobileMenu.querySelector("a").focus();
-    window.requestAnimationFrame(() => mobileMenu.classList.add("is-open"));
-  } else {
-    mobileMenu.classList.remove("is-open");
+    mobileMenu.querySelector("a")?.focus();
   }
 }
 
@@ -142,17 +190,6 @@ window.matchMedia("(min-width: 761px)").addEventListener("change", event => {
   if (event.matches && menuToggle.getAttribute("aria-expanded") === "true") setMenu(false);
 });
 
-const revealObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("is-visible");
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12, rootMargin: "0px 0px -40px" });
-
-document.querySelectorAll(".reveal").forEach(element => revealObserver.observe(element));
-
 const sectionObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (!entry.isIntersecting) return;
@@ -169,11 +206,12 @@ document.querySelectorAll("#projects, #about, #services, #process").forEach(sect
 const filterButtons = document.querySelectorAll("[data-filter]");
 const projectCards = document.querySelectorAll("[data-project-card]");
 const projectCount = document.querySelector("#project-count");
-const projectsGrid = document.querySelector("#projects-grid");
 
 function projectWord(count) {
-  if (count === 1) return "проект";
-  if (count >= 2 && count <= 4) return "проекта";
+  const mod10 = count % 10;
+  const mod100 = count % 100;
+  if (mod10 === 1 && mod100 !== 11) return "проект";
+  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return "проекта";
   return "проектов";
 }
 
@@ -191,13 +229,9 @@ filterButtons.forEach(button => {
     projectCards.forEach(card => {
       const visible = filter === "all" || card.dataset.category === filter;
       card.hidden = !visible;
-      if (visible) {
-        visibleCount += 1;
-        card.classList.add("is-visible");
-      }
+      if (visible) visibleCount += 1;
     });
 
-    projectsGrid.classList.toggle("is-filtered", filter !== "all");
     projectCount.textContent = `${String(visibleCount).padStart(2, "0")} ${projectWord(visibleCount)}`;
   });
 });
@@ -206,26 +240,30 @@ function openProject(key) {
   const project = projects[key];
   if (!project || typeof dialog.showModal !== "function") return;
 
+  const secondaryAction = project.secondaryUrl
+    ? `<a class="button button--secondary" href="${project.secondaryUrl}" target="_blank" rel="noopener noreferrer">${project.secondaryLabel}</a>`
+    : `<button class="button button--secondary" type="button" data-close-dialog>Закрыть</button>`;
+
   dialogContent.innerHTML = `
     <div class="dialog-hero">
       <img src="${project.image}" alt="${project.alt}" width="1440" height="1000">
     </div>
     <div class="dialog-body">
-      <p class="dialog-kicker">${project.kicker}</p>
+      <p class="eyebrow">${project.kicker}</p>
       <h2 id="dialog-title">${project.title}</h2>
       <p class="dialog-lead">${project.lead}</p>
       <p class="dialog-description">${project.description}</p>
       <dl class="dialog-meta">
-        <div><dt>РОЛЬ</dt><dd>${project.role}</dd></div>
-        <div><dt>ФОРМАТ</dt><dd>${project.format}</dd></div>
-        <div><dt>ФОКУС</dt><dd>${project.focus}</dd></div>
+        <div><dt>Роль</dt><dd>${project.role}</dd></div>
+        <div><dt>Формат</dt><dd>${project.format}</dd></div>
+        <div><dt>Стек</dt><dd>${project.stack}</dd></div>
       </dl>
-      <div class="dialog-features">
-        ${project.features.map((feature, index) => `<div class="dialog-feature"><span>0${index + 1}</span>${feature}</div>`).join("")}
-      </div>
+      <ul class="dialog-features">
+        ${project.features.map((feature, index) => `<li><span>0${index + 1}</span>${feature}</li>`).join("")}
+      </ul>
       <div class="dialog-actions">
-        <a class="button button--primary" href="${project.url}" target="_blank" rel="noopener noreferrer">Открыть проект <span aria-hidden="true">↗</span></a>
-        <button class="button button--ghost" type="button" data-close-dialog>Вернуться к работам</button>
+        <a class="button button--primary" href="${project.url}" target="_blank" rel="noopener noreferrer">Открыть проект ↗</a>
+        ${secondaryAction}
       </div>
     </div>
   `;
@@ -237,7 +275,6 @@ function openProject(key) {
 document.addEventListener("click", event => {
   const projectTrigger = event.target.closest("[data-project]");
   if (projectTrigger) openProject(projectTrigger.dataset.project);
-
   if (event.target.closest("[data-close-dialog]")) dialog.close();
 });
 
@@ -250,53 +287,5 @@ dialog.addEventListener("click", event => {
   }
 });
 dialog.addEventListener("close", () => document.body.classList.remove("modal-open"));
-
-if (finePointer && !reducedMotion) {
-  const cursorDot = document.querySelector(".cursor-dot");
-  const cursorRing = document.querySelector(".cursor-ring");
-  const stage = document.querySelector(".visual-stage");
-  let cursorX = -100;
-  let cursorY = -100;
-  let ringX = -100;
-  let ringY = -100;
-
-  window.addEventListener("pointermove", event => {
-    cursorX = event.clientX;
-    cursorY = event.clientY;
-    cursorDot.style.opacity = "1";
-    cursorRing.style.opacity = "1";
-    cursorDot.style.transform = `translate(${cursorX - 2.5}px, ${cursorY - 2.5}px)`;
-  }, { passive: true });
-
-  document.addEventListener("pointerover", event => {
-    cursorRing.classList.toggle("is-hovering", Boolean(event.target.closest("a, button, [data-project]")));
-  });
-
-  function animateCursor() {
-    ringX += (cursorX - ringX) * 0.14;
-    ringY += (cursorY - ringY) * 0.14;
-    const size = cursorRing.classList.contains("is-hovering") ? 52 : 30;
-    cursorRing.style.transform = `translate(${ringX - size / 2}px, ${ringY - size / 2}px)`;
-    window.requestAnimationFrame(animateCursor);
-  }
-
-  animateCursor();
-
-  if (stage) {
-    const heroVisual = document.querySelector(".hero-visual");
-    heroVisual.addEventListener("pointermove", event => {
-      const rect = heroVisual.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width - 0.5;
-      const y = (event.clientY - rect.top) / rect.height - 0.5;
-      stage.style.setProperty("--rx", `${-y * 5}deg`);
-      stage.style.setProperty("--ry", `${x * 7}deg`);
-    });
-
-    heroVisual.addEventListener("pointerleave", () => {
-      stage.style.setProperty("--rx", "0deg");
-      stage.style.setProperty("--ry", "0deg");
-    });
-  }
-}
 
 document.querySelector("#current-year").textContent = String(new Date().getFullYear());
